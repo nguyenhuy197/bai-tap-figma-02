@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- favicon -->
+    <link rel="apple-touch-icon" sizes="57x57" href="./assets/favicon/apple-icon-57x57.png" />
+    <link rel="apple-touch-icon" sizes="60x60" href="./assets/favicon/apple-icon-60x60.png" />
+    <link rel="apple-touch-icon" sizes="72x72" href="./assets/favicon/apple-icon-72x72.png" />
+    <link rel="apple-touch-icon" sizes="76x76" href="./assets/favicon/apple-icon-76x76.png" />
+    <link rel="apple-touch-icon" sizes="114x114" href="./assets/favicon/apple-icon-114x114.png" />
+    <link rel="apple-touch-icon" sizes="120x120" href="./assets/favicon/apple-icon-120x120.png" />
+    <link rel="apple-touch-icon" sizes="144x144" href="./assets/favicon/apple-icon-144x144.png" />
+    <link rel="apple-touch-icon" sizes="152x152" href="./assets/favicon/apple-icon-152x152.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-icon-180x180.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./assets/favicon/android-icon-192x192.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="./assets/favicon/favicon-96x96.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png" />
+    <link rel="manifest" href="./assets/favicon/manifest.json" />
+    <meta name="msapplication-TileColor" content="#ffffff" />
+    <meta name="msapplication-TileImage" content="./assets/favicon/ms-icon-144x144.png" />
+    <meta name="theme-color" content="#ffffff" />
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+    <!-- font family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet" />
+    <!-- reset.css -->
+    <link rel="stylesheet" href="./assets/CSS/reset.css" />
+    <!-- style.css -->
+    <link rel="stylesheet" href="./assets/CSS/style.css" />
+    <!-- responsive.css -->
+    <link rel="stylesheet" href="./assets/CSS/responsive.css" />
+    <title>Biccas</title>
+</head>
+
+<body>
+    <!-- header -->
+    <header class="header">
+        <div class="container">
+            <!-- header top -->
+            <div class="header-top">
+                <!-- logo -->
+                <a href="./" class="logo header-logo">Biccas</a>
+                <!-- navbar -->
+                <nav class="navbar">
+                    <ul class="navbar__list" id="navbar__list--pc">
+                        <li class="navbar__item">
+                            <a href="#!" class="navbar__link">Home</a>
+                        </li>
+                        <li class="navbar__item">
+                            <a href="#!" class="navbar__link">Product</a>
+                        </li>
+                        <li class="navbar__item">
+                            <a href="#!" class="navbar__link">FAQ</a>
+                        </li>
+                        <li class="navbar__item">
+                            <a href="#!" class="navbar__link">Blog</a>
+                        </li>
+                        <li class="navbar__item">
+                            <a href="#!" class="navbar__link">About Us</a>
+                        </li>
+                    </ul>
+                </nav>
+                <!-- cta action -->
+                <div class="header__cta">
+                    <a href="#!" class="btn__header--login">Login</a>
+                    <a href="#!" class="btn__header--sign-up">Sign Up</a>
+                </div>
+            </div>
+
+            <!-- hero -->
+            <div class="hero">
+                <div class="hero__row">
+                    <!-- hero left -->
+                    <section class="hero__content">
+                        <h1 class="hero__content--heading">
+                            We're here to Increase your Productivity
+                        </h1>
+                        <img src="./assets/icon/hero-line-01.svg" alt="" class="hero__line" />
+                        <p class="hero__content--desc">
+                            Let's make your work more organize and easily
+                            using the Taskio Dashboard with many of the
+                            latest featuresin managing work every day.
+                        </p>
+                        <!-- hero action -->
+                        <div class="hero__action">
+                            <a href="#!" class="hero__action--btn">
+                                Try free trial
+                            </a>
+                            <div class="hero__view-demo">
+                                <figure class="hero__view-demo--box">
+                                    <img src="./assets/icon/stroke.svg" alt="" class="hero__view-demo--icon" />
+                                </figure>
+                                <a href="#!" class="hero__view-demo--desc">
+                                    View Demo
+                                </a>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- hero right -->
+                    <div class="hero__media">
+                        <figure class="hero__image">
+                            <img src="./assets/img/hero-img-01.svg" alt="We're hero to Increase your Productivity"
+                                class="hero__img" />
+                        </figure>
+                    </div>
+                </div>
+            </div>
+
+            <div class="company">
+                <h2 class="company__heading">
+                    More than 25,000 teams use Collabs
+                </h2>
+                <!-- company list -->
+                <div class="company__list">
+                    <!-- item 1 -->
+                    <section class="company__item">
+                        <img src="/assets/icon/company-unslash.svg" alt="Unsplash" class="company__icon" />
+                        <h3 class="company__title">Unsplash</h3>
+                    </section>
+                    <!-- item 2 -->
+                    <section class="company__item">
+                        <svg class="company__icon icon-notion" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                            <path fill="currentColor"
+                                d="M94.9 100.2c14.9 12.1 20.5 11.2 48.6 9.3L407.8 93.6c5.6 0 .9-5.6-.9-6.5L362.9 55.4c-8.4-6.5-19.6-14-41.1-12.1L65.9 61.9c-9.3 .9-11.2 5.6-7.5 9.3l36.4 28.9zm15.9 61.6l0 278.1c0 14.9 7.5 20.5 24.3 19.6l290.5-16.8c16.8-.9 18.7-11.2 18.7-23.3l0-276.2c0-12.1-4.7-18.7-15-17.7L125.7 143.1c-11.2 .9-14.9 6.5-14.9 18.7zm286.7 14.9c1.9 8.4 0 16.8-8.4 17.8l-14 2.8 0 205.3c-12.2 6.5-23.4 10.3-32.7 10.3-15 0-18.7-4.7-29.9-18.7l-91.5-143.7 0 139 29 6.5s0 16.8-23.4 16.8l-64.4 3.7c-1.9-3.7 0-13.1 6.5-14.9l16.8-4.7 0-183.8-23.3-1.9c-1.9-8.4 2.8-20.5 15.9-21.5l69.1-4.7 95.3 145.6 0-128.8-24.3-2.8c-1.9-10.3 5.6-17.7 14.9-18.7l64.5-3.8zM44.4 36.7L310.6 17.1c32.7-2.8 41.1-.9 61.6 14l85 59.7c14 10.3 18.7 13.1 18.7 24.3l0 327.6c0 20.5-7.5 32.7-33.6 34.5L133.2 495.8c-19.6 .9-29-1.9-39.2-14.9L31.4 399.7c-11.2-14.9-15.9-26.1-15.9-39.2l0-291.2c0-16.8 7.5-30.8 28.9-32.7z" />
+                        </svg>
+                        <h3 class="company__title">Notion</h3>
+                    </section>
+                    <!-- item 3 -->
+                    <section class="company__item">
+                        <img src="./assets/icon/company-intercom.svg" alt="INTERCOM" class="company__icon" />
+                        <h3 class="company__title">INTERCOM</h3>
+                    </section>
+                    <!-- item 4 -->
+                    <section class="company__item">
+                        <img src="./assets/icon/company-descript.svg" alt="descript" class="company__icon" />
+                        <h3 class="company__title">descript</h3>
+                    </section>
+                    <!-- item 5 -->
+                    <section class="company__item">
+                        <figure class="company__icon-box">
+                            <img src="./assets/icon/company-grammarly.svg" alt="grammarly"
+                                class="company__icon icon-grammarly" />
+                        </figure>
+                        <h3 class="company__title">grammarly</h3>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Tablet/Mobile header -->
+    <div class="mobile-header">
+        <!-- Tablet/Mobile menu -->
+        <input type="checkbox" name="menu-checkbox" id="menu-checkbox" class="menu-checkbox" hidden>
+        <label for="menu-checkbox">
+            <svg class="icon-menu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                <path fill="currentColor"
+                    d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z" />
+            </svg>
+        </label>
+
+        <!-- overlay -->
+        <label for="menu-checkbox" class="menu-overlay"></label>
+
+        <!-- menu content -->
+        <div class="menu-drawer">
+            <!-- menu drawer top -->
+            <div class="menu-drawer__top">
+                <!-- logo -->
+                <a href="./" class="logo">Biccas</a>
+                <!-- icon close menu -->
+                <label for="menu-checkbox">
+                    <svg class="close__menu" xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 512 512">
+                        <path fill="currentColor"
+                            d="M256 512a256 256 0 1 0 0-512 256 256 0 1 0 0 512zM167 167c9.4-9.4 24.6-9.4 33.9 0l55 55 55-55c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9l-55 55 55 55c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-55-55-55 55c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9l55-55-55-55c-9.4-9.4-9.4-24.6 0-33.9z" />
+                    </svg>
+                </label>
+            </div>
+
+            <!-- nav mobile -->
+             <ul id="navbar__list--mobile"></ul>
+             <!-- Sử dụng js để copy -->
+              <script>
+                const navPC = document.querySelector("#navbar__list--pc");
+                const navMobile = document.querySelector("#navbar__list--mobile");
+                // sao chép
+                navMobile.innerHTML = navPC.innerHTML;
+              </script>
+        </div>
+    </div>
+
+    <!-- main -->
+    <main>
+        <!-- your partner -->
+        <section class="your-partner">
+            <div class="container">
+                <div class="your-partner__row">
+                    <!-- your partner left -->
+                    <div class="your-partner__left">
+                        <h2 class="your-partner__heading">
+                            How we support our partner all over the world
+                        </h2>
+                        <p class="your-partner__desc">
+                            SaaS become a common delivery model for many
+                            business application, including office software,
+                            messaging software, payroll processing software,
+                            DBMS software,management software
+                        </p>
+                        <div class="your-partner__rating">
+                            <div class="rating__item">
+                                <div class="dots">
+                                    <svg class="dot-star" width="26" height="24" viewBox="0 0 26 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M13 0L15.9187 8.98278H25.3637L17.7225 14.5344L20.6412 23.5172L13 17.9656L5.35879 23.5172L8.27747 14.5344L0.636266 8.98278H10.0813L13 0Z"
+                                            fill="#FFC728" />
+                                    </svg>
+                                    <svg class="dot-star" width="26" height="24" viewBox="0 0 26 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M13 0L15.9187 8.98278H25.3637L17.7225 14.5344L20.6412 23.5172L13 17.9656L5.35879 23.5172L8.27747 14.5344L0.636266 8.98278H10.0813L13 0Z"
+                                            fill="#FFC728" />
+                                    </svg>
+                                    <svg class="dot-star" width="26" height="24" viewBox="0 0 26 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M13 0L15.9187 8.98278H25.3637L17.7225 14.5344L20.6412 23.5172L13 17.9656L5.35879 23.5172L8.27747 14.5344L0.636266 8.98278H10.0813L13 0Z"
+                                            fill="#FFC728" />
+                                    </svg>
+                                    <svg class="dot-star" width="26" height="24" viewBox="0 0 26 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M13 0L15.9187 8.98278H25.3637L17.7225 14.5344L20.6412 23.5172L13 17.9656L5.35879 23.5172L8.27747 14.5344L0.636266 8.98278H10.0813L13 0Z"
+                                            fill="#FFC728" />
+                                    </svg>
+                                    <svg class="dot-star" width="26" height="24" viewBox="0 0 26 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M13 0L15.9187 8.98278H25.3637L17.7225 14.5344L20.6412 23.5172L13 17.9656L5.35879 23.5172L8.27747 14.5344L0.636266 8.98278H10.0813L13 0Z"
+                                            fill="#FFC728" />
+                                    </svg>
+                                </div>
+                                <p class="rating__desc">
+                                    <span class="rating__desc--custom">
+                                        4.9
+                                    </span>
+                                    / 5 rating
+                                </p>
+                                <p class="rating__name">databricks</p>
+                            </div>
+                            <div class="rating__item">
+                                <div class="dots">
+                                    <svg class="dot-star" width="26" height="24" viewBox="0 0 26 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M13 0L15.9187 8.98278H25.3637L17.7225 14.5344L20.6412 23.5172L13 17.9656L5.35879 23.5172L8.27747 14.5344L0.636266 8.98278H10.0813L13 0Z"
+                                            fill="#FFC728" />
+                                    </svg>
+                                    <svg class="dot-star" width="26" height="24" viewBox="0 0 26 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M13 0L15.9187 8.98278H25.3637L17.7225 14.5344L20.6412 23.5172L13 17.9656L5.35879 23.5172L8.27747 14.5344L0.636266 8.98278H10.0813L13 0Z"
+                                            fill="#FFC728" />
+                                    </svg>
+                                    <svg class="dot-star" width="26" height="24" viewBox="0 0 26 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M13 0L15.9187 8.98278H25.3637L17.7225 14.5344L20.6412 23.5172L13 17.9656L5.35879 23.5172L8.27747 14.5344L0.636266 8.98278H10.0813L13 0Z"
+                                            fill="#FFC728" />
+                                    </svg>
+                                    <svg class="dot-star" width="26" height="24" viewBox="0 0 26 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M13 0L15.9187 8.98278H25.3637L17.7225 14.5344L20.6412 23.5172L13 17.9656L5.35879 23.5172L8.27747 14.5344L0.636266 8.98278H10.0813L13 0Z"
+                                            fill="#FFC728" />
+                                    </svg>
+                                    <svg class="dot-star" width="26" height="24" viewBox="0 0 26 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M13 0L15.9187 8.98278H25.3637L17.7225 14.5344L20.6412 23.5172L13 17.9656L5.35879 23.5172L8.27747 14.5344L0.636266 8.98278H10.0813L13 0Z"
+                                            fill="#BBBBBB" />
+                                    </svg>
+                                </div>
+                                <p class="rating__desc">
+                                    <span class="rating__desc--custom">
+                                        4.8
+                                    </span>
+                                    / 5 rating
+                                </p>
+                                <p class="rating__name">chainalysis</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- your partner right -->
+                    <div class="your-partner__right">
+                        <!-- your partner item 1 -->
+                        <section class="your-partner__item">
+                            <div class="your-partner__item--left">
+                                <img src="./assets/icon/your-partner-icon-01.svg" alt="" class="your-partner__icon" />
+                            </div>
+                            <div class="your-partner__item--right">
+                                <h3 class="your-partner__item--title">
+                                    Publishing
+                                </h3>
+                                <p class="your-partner__item--desc">
+                                    Plan, collaborate, and publishing your
+                                    content that drives meaningful
+                                    engagement and growth for your band
+                                </p>
+                            </div>
+                        </section>
+                        <!-- your partner item 1 -->
+                        <section class="your-partner__item">
+                            <div class="your-partner__item--left">
+                                <img src="./assets/icon/your-partner-icon-02.svg" alt="" class="your-partner__icon" />
+                            </div>
+                            <div class="your-partner__item--right">
+                                <h3 class="your-partner__item--title">
+                                    Analytics
+                                </h3>
+                                <p class="your-partner__item--desc">
+                                    Analyze your performance and create
+                                    goegeous report
+                                </p>
+                            </div>
+                        </section>
+                        <!-- your partner item 1 -->
+                        <section class="your-partner__item">
+                            <div class="your-partner__item--left">
+                                <img src="./assets/icon/your-partner-icon-03.svg" alt="" class="your-partner__icon" />
+                            </div>
+                            <div class="your-partner__item--right">
+                                <h3 class="your-partner__item--title">
+                                    Engagement
+                                </h3>
+                                <p class="your-partner__item--desc">
+                                    Quickly navigate you and a engage with
+                                    your adience
+                                </p>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- feature -->
+        <section class="feature">
+            <div class="container">
+                <!-- feature title -->
+                <section class="feature__content">
+                    <h2 class="feature__heading">
+                        Our Features you can get
+                    </h2>
+                    <p class="feature__desc">
+                        We offer a variety of interesting features that you
+                        can help increase yor productivity at work and
+                        manage your projrct esaly
+                    </p>
+                    <a href="#!" class="btn__feature--get-started">
+                        Get Started
+                    </a>
+                </section>
+                <!-- feature list -->
+                <div class="feature__list">
+                    <!-- feature item 1 -->
+                    <section class="feature__item">
+                        <figure class="feature__item-figure">
+                            <img src="./assets/img/feature-item-01.svg" alt="Collboration Teams"
+                                class="feature__item-img" />
+                        </figure>
+                        <h3 class="feature__item-title">
+                            Colldoration Teams
+                        </h3>
+                        <p class="first-desc feature__item-desc">
+                            Here you can handle projects together with team
+                            virtually
+                        </p>
+                    </section>
+                    <!-- feature item 2 -->
+                    <section class="feature__item">
+                        <figure class="feature__item-figure">
+                            <img src="./assets/img/feature-item-02.svg" alt="Cloud Storage" class="feature__item-img" />
+                        </figure>
+                        <h3 class="feature__item-title">Cloud Storage</h3>
+                        <p class="first-desc feature__item-desc">
+                            Here you can handle projects together with team
+                            virtually
+                        </p>
+                    </section>
+                    <!-- feature item 3 -->
+                    <section class="feature__item">
+                        <figure class="feature__item-figure">
+                            <img src="./assets/img/feature-item-03.svg" alt="Daily Analytics"
+                                class="feature__item-img" />
+                        </figure>
+                        <h3 class="feature__item-title">Daily Analytics</h3>
+                        <p class="first-desc feature__item-desc">
+                            Here you can handle projects together with team
+                            virtually
+                        </p>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <!-- benifit -->
+        <section class="benifit">
+            <div class="container">
+                <div class="benifit__row">
+                    <!-- benifit left -->
+                    <section class="benifit__content">
+                        <h2 class="benifit__content-heading">
+                            What Benifit Will You Get
+                        </h2>
+                        <div class="benifit__list">
+                            <div class="benifit__item">
+                                <img src="./assets/icon/subtract.svg" alt="" class="benifit__item-icon" />
+                                <p class="first-desc benifit__item-desc">
+                                    Free Consulting With Experet Saving
+                                    Money
+                                </p>
+                            </div>
+                            <div class="benifit__item">
+                                <img src="./assets/icon/subtract.svg" alt="" class="benifit__item-icon" />
+                                <p class="first-desc benifit__item-desc">
+                                    Online Banking
+                                </p>
+                            </div>
+                            <div class="benifit__item">
+                                <img src="./assets/icon/subtract.svg" alt="" class="benifit__item-icon" />
+                                <p class="first-desc benifit__item-desc">
+                                    Investment Report Every Month
+                                </p>
+                            </div>
+                            <div class="benifit__item">
+                                <img src="./assets/icon/subtract.svg" alt="" class="benifit__item-icon" />
+                                <p class="first-desc benifit__item-desc">
+                                    Saving Money For The Future
+                                </p>
+                            </div>
+                            <div class="benifit__item">
+                                <img src="./assets/icon/subtract.svg" alt="" class="benifit__item-icon" />
+                                <p class="first-desc benifit__item-desc">
+                                    Online Transection
+                                </p>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- benifit right -->
+                    <div class="benifit__media">
+                        <img src="./assets/img/benifit-image-01.svg" alt="" class="benifit__media-image-01" />
+                        <img src="./assets/img/benifit-image-02.svg" alt="" class="benifit__media-image-02" />
+                        <figure class="benifit__media-figure">
+                            <img src="./assets/img/benifit-figure-img.svg" alt="" class="benifit__figure-img" />
+                        </figure>
+                        <img src="./assets/icon/benifit-media-icon.svg" alt="" class="benifit__media-icon" />
+                        <img src="./assets/img/benifit-image-03.svg" alt="" class="benifit__media-image-03" />
+                    </div>
+                </div>
+            </div>
+            <!-- plan -->
+            <section class="plan">
+                <div class="container">
+                    <h2 class="plan__heading">
+                        Choose Plan
+                        <br />
+                        That's Right For You
+                    </h2>
+                    <p class="plan__desc">
+                        Choose plan that works best for you, feel free to
+                        contact us
+                    </p>
+                    <!-- plan cta -->
+                    <div class="plan__action">
+                        <a href="#!" class="first-desc plan__action-btn--bil-monthly">
+                            Bil Monthly
+                        </a>
+                        <a href="#!" class="first-desc plan__action-btn--bil-yearly">
+                            Bil Yearly
+                        </a>
+                    </div>
+                </div>
+                <!-- plan list -->
+                <div class="plan__list">
+                    <!-- plan item 1 -->
+                    <section class="plan__item">
+                        <!-- plan title -->
+                        <h3 class="plan__item-heading">Free</h3>
+                        <p class="plan__item-desc">
+                            Have a go and test your superpowers
+                        </p>
+                        <!-- plan bil sale -->
+                        <div class="plan__pricing">
+                            <p class="first-desc plan__pricing-dola">$</p>
+                            <h3 class="plan__pricing-sale">0</h3>
+                        </div>
+                        <!-- plan item function -->
+                        <div class="plan__function">
+                            <!-- plan welfare -->
+                            <section class="plan__welfare">
+                                <img src="./assets/icon/subtract.svg" alt="" class="plan__welfare-icon" />
+                                <p class="plan__welfare-desc">2 Users</p>
+                            </section>
+                            <section class="plan__welfare">
+                                <img src="./assets/icon/subtract.svg" P class="plan__welfare-icon" />
+                                <p class="plan__welfare-desc">2 Files</p>
+                            </section>
+                            <section class="plan__welfare">
+                                <img src="./assets/icon/subtract.svg" alt="" class="plan__welfare-icon" />
+                                <p class="plan__welfare-desc">
+                                    Public Share & Comments
+                                </p>
+                            </section>
+                            <section class="plan__welfare">
+                                <img src="./assets/icon/subtract.svg" alt="" class="plan__welfare-icon" />
+                                <p class="plan__welfare-desc">
+                                    Chat Support
+                                </p>
+                            </section>
+                            <section class="plan__welfare">
+                                <img src="./assets/icon/subtract.svg" alt="" class="plan__welfare-icon" />
+                                <p class="plan__welfare-desc">
+                                    New income apps
+                                </p>
+                            </section>
+                            <a href="#!" class="plan__item-btn">
+                                Sign up for free
+                            </a>
+                        </div>
+                    </section>
+                    <!-- plan item 2 -->
+                    <section class="plan__item">
+                        <!-- plan title -->
+                        <h3 class="plan__item-heading">Pro</h3>
+                        <p class="plan__item-desc">
+                            Experiment the power of infinite possibilities
+                        </p>
+                        <!-- plan bil sale -->
+                        <div class="plan__pricing">
+                            <p class="first-desc plan__pricing-dola">$</p>
+                            <h3 class="plan__pricing-sale">8</h3>
+                        </div>
+                        <!-- save money -->
+                        <div class="plan__save-money">
+                            <p class="plan__save-money--desc">
+                                Save $50 a year
+                            </p>
+                        </div>
+                        <!-- plan item function -->
+                        <div class="plan__function">
+                            <!-- plan welfare -->
+                            <section class="plan__welfare">
+                                <img src="./assets/icon/subtract.svg" alt="" class="plan__welfare-icon" />
+                                <p class="plan__welfare-desc">4 Users</p>
+                            </section>
+                            <section class="plan__welfare">
+                                <img src="./assets/icon/subtract.svg" P class="plan__welfare-icon" />
+                                <p class="plan__welfare-desc">All apps</p>
+                            </section>
+                            <section class="plan__welfare">
+                                <img src="./assets/icon/subtract.svg" alt="" class="plan__welfare-icon" />
+                                <p class="plan__welfare-desc">
+                                    Unlimited editable exports
+                                </p>
+                            </section>
+                            <section class="plan__welfare">
+                                <img src="./assets/icon/subtract.svg" alt="" class="plan__welfare-icon" />
+                                <p class="plan__welfare-desc">
+                                    Folders and collaboration
+                                </p>
+                            </section>
+                            <section class="plan__welfare">
+                                <img src="./assets/icon/subtract.svg" alt="" class="plan__welfare-icon" />
+                                <p class="plan__welfare-desc">
+                                    All incoming apps
+                                </p>
+                            </section>
+                            <a href="#!" class="plan__item-btn">
+                                Go to pro
+                            </a>
+                        </div>
+                    </section>
+                    <!-- plan item 3 -->
+                    <section class="plan__item">
+                        <!-- plan title -->
+                        <h3 class="plan__item-heading">Business</h3>
+                        <p class="plan__item-desc">
+                            Unveil new superpowers and join the Design
+                            Leaque
+                        </p>
+                        <!-- plan bil sale -->
+                        <div class="plan__pricing">
+                            <p class="first-desc plan__pricing-dola">$</p>
+                            <h3 class="plan__pricing-sale">16</h3>
+                        </div>
+                        <!-- save money -->
+                        <div class="plan__save-money">
+                            <p class="plan__save-money--desc">
+                                Save $50 a year
+                            </p>
+                        </div>
+                        <!-- plan item function -->
+                        <div class="plan__function">
+                            <!-- plan welfare -->
+                            <section class="plan__welfare">
+                                <img src="./assets/icon/subtract.svg" alt="" class="plan__welfare-icon" />
+                                <p class="plan__welfare-desc">
+                                    All the features of pro plan
+                                </p>
+                            </section>
+                            <section class="plan__welfare">
+                                <img src="./assets/icon/subtract.svg" P class="plan__welfare-icon" />
+                                <p class="plan__welfare-desc">
+                                    Account success Manager
+                                </p>
+                            </section>
+                            <section class="plan__welfare">
+                                <img src="./assets/icon/subtract.svg" alt="" class="plan__welfare-icon" />
+                                <p class="plan__welfare-desc">
+                                    Single Sign-On (SSO)
+                                </p>
+                            </section>
+                            <section class="plan__welfare">
+                                <img src="./assets/icon/subtract.svg" alt="" class="plan__welfare-icon" />
+                                <p class="plan__welfare-desc">
+                                    Co-conception program
+                                </p>
+                            </section>
+                            <section class="plan__welfare">
+                                <img src="./assets/icon/subtract.svg" alt="" class="plan__welfare-icon" />
+                                <p class="plan__welfare-desc">
+                                    Collaboration-soon
+                                </p>
+                            </section>
+                            <a href="#!" class="plan__item-btn">
+                                Go to Business
+                            </a>
+                        </div>
+                    </section>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+        <!-- footer top -->
+        <section class="footer-top">
+            <div class="container">
+                <div class="footer-top__row">
+                    <!-- footer top left -->
+                    <section class="footer-top__content">
+                        <h2 class="content__heading">
+                            People are Saying About DoWhith
+                        </h2>
+                        <p class="content__desc">
+                            Everything you need to accept to payment and
+                            grow your money of manage anywhere on planet
+                        </p>
+                        <img src="./assets/img/footer-top-image-01.svg" alt="" class="content__image" />
+                        <p class="content__desc">
+                            I am very helped by this E-wallet application ,
+                            my days are very easy to use this application
+                            and its very helpful in my life , even I can pay
+                            a short time 😍
+                        </p>
+                        <p class="content__name">_ Aria Zinanrio</p>
+                        <div class="content__team">
+                            <img src="./assets/img/footer-top-img-01.svg" alt="" class="content__team-work" />
+                            <img src="./assets/img/footer-top-img-02.svg" alt="" class="content__team-work" />
+                            <img src="./assets/img/footer-top-img-03.svg" alt="" class="content__team-work" />
+                            <img src="./assets/img/footer-top-img-04.svg" alt="" class="content__team-work" />
+                            <div class="content__btn-play">
+                                <img src="./assets/icon/polygon.svg" alt="" class="content__btn-play--icon" />
+                            </div>
+                        </div>
+                    </section>
+                    <!-- footer top right -->
+                    <div class="footer-top__contact-us">
+                        <img src="./assets/img/contact-us-img.svg" alt="" class="contact-us__img" />
+                        <h3 class="contact-us__title">Get Started</h3>
+                        <div class="contact-us__box">
+                            <label for="email">Email</label>
+                            <input type="email" class="contact-us__email" id="email" name="email"
+                                placeholder="Enter your email" />
+                        </div>
+                        <div class="contact-us__box">
+                            <label for="message">Message</label>
+                            <textarea name="message" id="message" placeholder="What are you say ?"></textarea>
+                        </div>
+                        <a href="#!" class="contact-us__btn">
+                            Request Demo
+                        </a>
+                        <p class="contact-us__desc">
+                            or
+                            <span class="contact-us__desc-customer">
+                                Start Free Trial
+                            </span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- footer finally -->
+        <section class="footer-finally">
+            <div class="container">
+                <div class="footer-finally__row">
+                    <!-- footer finally left -->
+                    <section class="footer-finally__content">
+                        <a href="#!" class="logo footer-finally__logo">
+                            Biccas
+                        </a>
+                        <p class="footer-finally__content-desc">
+                            Get started noew try our product
+                        </p>
+                        <div class="footer-finally__content-box">
+                            <input type="email" id="email" name="email" class="footer-finally__content-email"
+                                placeholder="Enter your email here" />
+                            <button class="footer-finally__content-btn" type="submit">
+                                <img src="./assets/icon/footer-finally-arrow-icon.svg" alt=""
+                                    class="footer-finally__content-icon" />
+                            </button>
+                        </div>
+                    </section>
+                    <!-- footer finally right -->
+                    <div class="footer-finally__media">
+                        <!-- footer finally column 1 -->
+                        <section class="footer-finally__column">
+                            <p class="footer-finally__column-title">
+                                Support
+                            </p>
+                            <ul class="footer-finally__column-list">
+                                <li class="footer-finally__column-item">
+                                    <a href="#!" class="footer-finally__column-link">
+                                        Help centre
+                                    </a>
+                                </li>
+                                <li class="footer-finally__column-item">
+                                    <a href="#!" class="footer-finally__column-link">
+                                        Account information
+                                    </a>
+                                </li>
+                                <li class="footer-finally__column-item">
+                                    <a href="#!" class="footer-finally__column-link">
+                                        About
+                                    </a>
+                                </li>
+                                <li class="footer-finally__column-item">
+                                    <a href="#!" class="footer-finally__column-link">
+                                        Contact us
+                                    </a>
+                                </li>
+                            </ul>
+                        </section>
+                        <!-- footer finally column 2 -->
+                        <section class="footer-finally__column">
+                            <p class="footer-finally__column-title">
+                                Help and Solution
+                            </p>
+                            <ul class="footer-finally__column-list">
+                                <li class="footer-finally__column-item">
+                                    <a href="#!" class="footer-finally__column-link">
+                                        Talk to support
+                                    </a>
+                                </li>
+                                <li class="footer-finally__column-item">
+                                    <a href="#!" class="footer-finally__column-link">
+                                        Support docs
+                                    </a>
+                                </li>
+                                <li class="footer-finally__column-item">
+                                    <a href="#!" class="footer-finally__column-link">
+                                        System status
+                                    </a>
+                                </li>
+                                <li class="footer-finally__column-item">
+                                    <a href="#!" class="footer-finally__column-link">
+                                        Covid responde
+                                    </a>
+                                </li>
+                            </ul>
+                        </section>
+                        <!-- footer finally column 3 -->
+                        <section class="footer-finally__column">
+                            <p class="footer-finally__column-title">
+                                Product
+                            </p>
+                            <ul class="footer-finally__column-list">
+                                <li class="footer-finally__column-item">
+                                    <a href="#!" class="footer-finally__column-link">
+                                        Update
+                                    </a>
+                                </li>
+                                <li class="footer-finally__column-item">
+                                    <a href="#!" class="footer-finally__column-link">
+                                        Security
+                                    </a>
+                                </li>
+                                <li class="footer-finally__column-item">
+                                    <a href="#!" class="footer-finally__column-link">
+                                        Beta test
+                                    </a>
+                                </li>
+                                <li class="footer-finally__column-item">
+                                    <a href="#!" class="footer-finally__column-link">
+                                        Pricing product
+                                    </a>
+                                </li>
+                            </ul>
+                        </section>
+                    </div>
+                </div>
+                <div class="footer-finally__desc-finish">
+                    <p class="footer-finally__desc">
+                        © 2022 Biccas Inc. Copyright and rights reserved
+                    </p>
+                    <p class="footer-finally__desc">
+                        Terms and Condtions
+                        <span class="footer-finally__dot"></span>
+                        Privacy Policy
+                    </p>
+                </div>
+            </div>
+        </section>
+    </footer>
+</body>
+
+</html>
